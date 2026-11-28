@@ -1,0 +1,13 @@
+digraph tx { rankdir=LR; dpi=200; node [shape=circle, style=filled, fillcolor="#E8F0FE", fontname="DejaVu Sans", fontsize=12, width=1.2, fixedsize=true]; edge [fontname="DejaVu Sans", fontsize=10];
+ init [shape=point, width=0.12, fillcolor=black];
+ IDLE [label="IDLE\ntx = 1"]; START [label="START\ntx = 0"]; DATA [label="DATA\ntx = d[i]"]; STOP [label="STOP\ntx = 1"];
+ init -> IDLE [label="rst"];
+ IDLE -> IDLE [label="!tx_start"];
+ IDLE -> START [label="tx_start /\nshreg <= tx_data"];
+ START -> START [label="!bit_end"];
+ START -> DATA [label="bit_end /\ni = 0"];
+ DATA -> DATA [label="bit_end & i < 7 /\ni = i + 1\n(або !bit_end)"];
+ DATA -> STOP [label="bit_end & i = 7"];
+ STOP -> STOP [label="!bit_end"];
+ STOP -> IDLE [label="bit_end /\ntx_done = 1"];
+}

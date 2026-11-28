@@ -1,0 +1,13 @@
+digraph rx { rankdir=LR; dpi=200; node [shape=circle, style=filled, fillcolor="#E6F4EA", fontname="DejaVu Sans", fontsize=12, width=1.25, fixedsize=true]; edge [fontname="DejaVu Sans", fontsize=10];
+ init [shape=point, width=0.12, fillcolor=black];
+ IDLE [label="IDLE"]; START [label="START\nчекати\n½ біта"]; DATA [label="DATA\nвибірка\nу середині"]; STOP [label="STOP\nперевірка"];
+ init -> IDLE [label="rst"];
+ IDLE -> IDLE [label="rx_sync = 1"];
+ IDLE -> START [label="rx_sync = 0\n(спад)"];
+ START -> IDLE [label="cnt = ½T & rx_sync = 1\n(завада)"];
+ START -> DATA [label="cnt = ½T & rx_sync = 0 /\ni = 0"];
+ DATA -> DATA [label="cnt = T & i < 7 /\nshreg <= {rx, shreg[7:1]}"];
+ DATA -> STOP [label="cnt = T & i = 7"];
+ STOP -> IDLE [label="cnt = T & rx_sync = 1 /\nrx_data, rx_valid = 1"];
+ STOP -> IDLE [label="cnt = T & rx_sync = 0 /\nframe_err = 1", color="#C5221F", fontcolor="#C5221F"];
+}
