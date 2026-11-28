@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Fri Nov 20 18:34:19 2026
+[*]
+[timestart] 0
+[size] 1600 820
+[pos] -1 -1
+[treeopen] tb_uart.
+*-26.827116 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[signals_width] 260
+@200
+-Передавач (Tx)
+@28
+tb_uart.clk
+tb_uart.rst
+tb_uart.tx_start
+@22
+tb_uart.tx_data[7:0]
+@28
+tb_uart.txd
+@24
+tb_uart.tx_state[1:0]
+tb_uart.tx_bit_idx[2:0]
+tb_uart.tx_clk_cnt[8:0]
+@28
+tb_uart.tx_busy
+tb_uart.tx_done
+@200
+-Приймач (Rx)
+@28
+tb_uart.use_ext
+tb_uart.rxd
+tb_uart.rx_sync
+@24
+tb_uart.rx_state[1:0]
+tb_uart.rx_bit_idx[2:0]
+@22
+tb_uart.rx_shreg[7:0]
+@28
+tb_uart.rx_busy
+tb_uart.rx_valid
+@22
+tb_uart.rx_data[7:0]
+@28
+tb_uart.frame_err
+[pattern_trace] 1
+[pattern_trace] 0
