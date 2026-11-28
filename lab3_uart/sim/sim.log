@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_uart.vcd opened for output.
+@95710 ns PASS: T1 loopback 0x55: rx_data = 0x55
+@191230 ns PASS: T2 loopback 0xA5: rx_data = 0xA5
+@286750 ns PASS: T3 loopback 0x00: rx_data = 0x00
+@382270 ns PASS: T4 loopback 0xFF: rx_data = 0xFF
+@477790 ns PASS: T5 loopback 0x04 (variant): rx_data = 0x04
+@581957 ns PASS: T6 external 0x3C: rx_data = 0x3C
+@686123 ns PASS: T7 external stop=0: frame_err = 1
+Measured bit time = 8680.0 ns (ideal 8680.6 ns), baud = 115207
+@781630 ns PASS: T8 TxD bit time within 2% of 1/115200 s
+=== ALL TESTS PASSED ===
+../tb/tb_uart.v:153: $finish called at 781630000 (1ps)

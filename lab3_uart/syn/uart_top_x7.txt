@@ -1,0 +1,91 @@
+
+5. Printing statistics.
+
+=== $paramod$5585046091c6f2347fd7a59f83d700a7f41f3506\uart_rx ===
+
+   Number of wires:                 63
+   Number of wire bits:            210
+   Number of public wires:          13
+   Number of public wire bits:      38
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 86
+     CARRY4                          4
+     FDRE                           34
+     INV                             3
+     LUT1                            1
+     LUT2                            7
+     LUT3                            8
+     LUT5                            2
+     LUT6                           12
+     MUXF7                          13
+     MUXF8                           2
+
+=== $paramod$5585046091c6f2347fd7a59f83d700a7f41f3506\uart_tx ===
+
+   Number of wires:                 39
+   Number of wire bits:            141
+   Number of public wires:          11
+   Number of public wire bits:      36
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 56
+     CARRY4                          4
+     FDRE                           23
+     FDSE                            1
+     INV                             3
+     LUT2                            8
+     LUT3                            4
+     LUT4                            5
+     LUT5                            2
+     LUT6                            4
+     MUXF7                           2
+
+=== uart_top ===
+
+   Number of wires:                 25
+   Number of wire bits:             53
+   Number of public wires:          12
+   Number of public wire bits:      26
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 29
+     $paramod$5585046091c6f2347fd7a59f83d700a7f41f3506\uart_rx      1
+     $paramod$5585046091c6f2347fd7a59f83d700a7f41f3506\uart_tx      1
+     BUFG                            1
+     IBUF                           12
+     OBUF                           14
+
+=== design hierarchy ===
+
+   uart_top                          1
+     $paramod$5585046091c6f2347fd7a59f83d700a7f41f3506\uart_rx      1
+     $paramod$5585046091c6f2347fd7a59f83d700a7f41f3506\uart_tx      1
+
+   Number of wires:                127
+   Number of wire bits:            404
+   Number of public wires:          36
+   Number of public wire bits:     100
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                169
+     BUFG                            1
+     CARRY4                          8
+     FDRE                           57
+     FDSE                            1
+     IBUF                           12
+     INV                             6
+     LUT1                            1
+     LUT2                           15
+     LUT3                           12
+     LUT4                            5
+     LUT5                            4
+     LUT6                           16
+     MUXF7                          15
+     MUXF8                           2
+     OBUF                           14
+

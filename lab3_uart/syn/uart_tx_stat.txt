@@ -1,0 +1,20 @@
+
+5. Printing statistics.
+
+=== uart_tx ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       48 wires
+       96 wire bits
+       48 public wires
+       96 public wire bits
+        7 ports
+       14 port bits
+       70 cells
+        8   SB_CARRY
+       13   SB_DFFESR
+        1   SB_DFFESS
+       10   SB_DFFSR
+       38   SB_LUT4
+
